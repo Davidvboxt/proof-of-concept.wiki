@@ -25,59 +25,59 @@ Doelstelling
 Narrowcasting app met informatie panelen, die getoond kan worden op een TV-scherm in een kantoor van een bedrijf dat Simplicate gebruikt. 
 
 Oplevering
--	Baseer je op de Simplicate huisstijl/ kleuren/ lettertype
--	Maak de panelen en layout visueel aantrekkelijk
--	Bedenk welke informatie interessant kan zijn voor een bedrijf
+* Baseer je op de Simplicate huisstijl/ kleuren/ lettertype
+* Maak de panelen en layout visueel aantrekkelijk
+* Bedenk welke informatie interessant kan zijn voor een bedrijf
 
 Ideeën
--	Komende verjaardagen
--	Sales voortgang en/of prognose
--	Klanten op de kaart
--	Hoeveel uren er al geschreven zijn deze week
--	5 nieuwe projecten
--	Laatste geaccepteerde sale, met een fotootje van de sales verantwoordelijke
--	Of je mag zelf beslissen
+* Komende verjaardagen
+* Sales voortgang en/of prognose
+* Klanten op de kaart
+* Hoeveel uren er al geschreven zijn deze week
+* 5 nieuwe projecten
+* Laatste geaccepteerde sale, met een fotootje van de sales verantwoordelijke
+* Of je mag zelf beslissen
 
 Randvoorwaarden
 
-Planning van het project:
-⁃	Briefing & debriefing
-⁃	Research doen op de API van Simplicate
-⁃	Documentatie lezen van API op http://developer.simplicate.com
-⁃	Demo app gebruiken voor testen http://demofdnd.simplicate.app/, 
-⁃	Opdracht formulier doorlezen
-⁃	Ideeën schetsen en uitschrijven
-⁃	Projectstructuur maken
+* Planning van het project:
+* Briefing & debriefing
+* Research doen op de API van Simplicate
+* Documentatie lezen van API op http://developer.simplicate.com
+* Demo app gebruiken voor testen http://demofdnd.simplicate.app/, 
+* Opdracht formulier doorlezen
+* Ideeën schetsen en uitschrijven
+* Projectstructuur maken
 
-⁃       Code/design reviews
-⁃       Lighthouse en handmatige tests houden
+* Code/design reviews
+* Lighthouse en handmatige tests houden
 
 Noodzakelijkheden bij het starten van het project:
-⁃	Weekelijks overleg met de opdrachtgever op maandag 12 juni en maandag 19 juni 11:30 uur en dan de eindpresentatie op donderdag 22 juni
-⁃	Communicatie via Slack account
+* Weekelijks overleg met de opdrachtgever op maandag 12 juni en maandag 19 juni 11:30 uur en dan de eindpresentatie op donderdag 22 juni
+* Communicatie via Slack account
 
 Urenbudget:
 Er wordt per dag 6 uur aan het project gewerkt.
 
 Benodigde systemen, technieken en expertise:
-⁃	API van Simplicate
-⁃	Demo omgeving van Simplicate
-⁃	Coding 
-⁃	Schetsen/ Figma design
-⁃	Logboek bijhouden
-⁃	Github/ hoisting website
+* API van Simplicate
+* Demo omgeving van Simplicate
+* Coding 
+* Schetsen/ Figma design
+* Logboek bijhouden
+* Github/ hoisting website
 
 Welke specificaties en eisen stelt Simplicate aan de oplevering:
-⁃	Alleen Responsive maken voor desktop, tablet en tv-scherm 
-⁃	Huisstijl aanhouden
-⁃	Gebruik maken van Simplicate data en API
+* Alleen Responsive maken voor desktop, tablet en tv-scherm 
+* Huisstijl aanhouden
+* Gebruik maken van Simplicate data en API
 
-⁃       Empty & loading
-⁃       De panelen en layout visueel aantrekkelijk maken
+* Empty & loading
+* De panelen en layout visueel aantrekkelijk maken
 
 Obstakels denkbaar aanwezig die extern liggen:
-⁃	Uitval van GitHub
-⁃	Uitval internet
+* Uitval van GitHub
+* Uitval internet
 
 Gebruikers van het eindresultaat
 Voor wie is de website bedoeld en wie is je doelgroep:
