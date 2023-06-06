@@ -16,7 +16,7 @@ Maak een Narrowcasting app met één of meer informatie panelen.
 Simplicate is een bedrijfssoftware voor digitaal agency, accountants en soortgelijke professionele dienstverleners. Simplicate maakt de flow van het bedrijf, van het eerste klantcontact tot en met de factuur, zo efficiënt mogelijk. Simplicate is een SaaS, wat betekent dat het draait in de cloud en gebruikt kan worden via browser of app. Simplicate gebruikt een eigen omgeving met daarin gegevens van bijvoorbeeld klanten, contactpersonen, werknemers etc. 
 
 ### Opdracht beschrijving
-Maak een narrowcasting app met verschillende panelen en maak gebruik de Simplicate data doormiddel van hun API. 
+Maak een narrowcasting applicatie met een of meer informatie-panelen, die getoond kan worden op een TV-scherm in een kantoor van een bedrijf dat Simplicate data gebruikt doormiddel van hun API.
 
 ### Aanleiding
 Simplicate wilt in alle bedrijven die Simplicate Software gebruiken informatie uitwisselen met werknemers 
