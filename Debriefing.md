@@ -5,12 +5,12 @@ Userstory:
 Maak een Narrowcasting app met één of meer informatie panelen. 
 
 Contactgegevens
-•	Bedrijfsnaam: Siomplicate
-•	Naam contactpersoon: Marc van Gend, Niek Schoone, Mark Nannen
-•	E-mailadres: [marc.vangend@simplicate.nl](mailto:marc.vangend@simplicate.nl), [niek.schoone@simplicate.nl](mailto:niek.schoone@simplicate.nl), mark.nannen@simplicate.nl
-•	Telefoonnummer: geen
-•	Datum aanvraag: 5 juni 2023
-•	Datum terugkoppeling: 22-06-2023
+* Bedrijfsnaam: Siomplicate
+* Naam contactpersoon: Marc van Gend, Niek Schoone, Mark Nannen
+* E-mailadres: [marc.vangend@simplicate.nl](mailto:marc.vangend@simplicate.nl), [niek.schoone@simplicate.nl](mailto:niek.schoone@simplicate.nl), mark.nannen@simplicate.nl
+* Telefoonnummer: geen
+* Datum aanvraag: 5 juni 2023
+* Datum terugkoppeling: 22-06-2023
 
 Achtergrond informatie:
 Simplicate is een bedrijfssoftware voor digitaal agency, accountants en soortgelijke professionele dienstverleners. Simplicate maakt de flow van het bedrijf, van het eerste klantcontact tot en met de factuur, zo efficiënt mogelijk. Simplicate is een SaaS, wat betekent dat het draait in de cloud en gebruikt kan worden via browser of app. Simplicate gebruikt een eigen omgeving met daarin gegevens van bijvoorbeeld klanten, contactpersonen, werknemers etc. 
