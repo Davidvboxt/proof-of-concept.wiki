@@ -39,6 +39,7 @@ Ook kregen we tijdens de les de opdracht om een leuke interactie te schetsen om 
 ![foto-3](https://github.com/Davidvboxt/proof-of-concept/assets/112856021/3595601e-a9ba-48a3-9ff5-16c3b0f9419a)
 
 ## Bouwen
+### Api
 Om te kunnen laten zien wie er allemaal in de huidige maand jarig was moest ik data uit de Siplicate api halen. Dit deed ik doormiddel van een get request. In de get request moest ik een Authentication-Key en een Authentication-Secret toepassen. Dit was voor mij nog nieuw en had daarom veel tijd nodig om dit uit te vogelen. De Simplicate omgeving heeft een authentication key en authentication secret gegenereerd om de API calls te autoriseren.
 
 `app.get('/', (req, res) => {
@@ -48,6 +49,7 @@ Om te kunnen laten zien wie er allemaal in de huidige maand jarig was moest ik d
     'Authentication-Secret': "eiZOT04oWOcQUg2XEzkiI42XyvNInifc"
   }`
 
+### Filteren
 Ook moest ik de data filteren om alleen de verjaardagen te laten zien die alleen die maand afspeelde. Dit was voor mij ook een uitdaging en kon ik ook niet zonder hulp van een docent bouwen. Ik filterde het doormiddel van een `dataArray.filter`. Hierin vertelde ik dat ik alleen de 2de object wou laten zien. Het 2de object in de array was namelijk de maand waarin de persoon jarig was. Door dit aan te geven moest ik het object splitten. Dit deed ik doormiddel van een .split functie.
 
 `
@@ -71,6 +73,16 @@ Ook moest ik de data filteren om alleen de verjaardagen te laten zien die alleen
 `
 
 ## Integreren
-
+Met dit project heb ik mijn website online gezet met Cyclic. Ik heb dit gekozen omdat mij nog niet lukt om project online te hosten via anderen websites. Ook heb ik GitHub desktop gebruikt om pushes te maken naar GitHub en het project bij te houden.
 
 ## Testen
+### Code/Design-review
+Tijdens een Code/Design-review verzamelde ik feedback op mijn prototype door een User Test te doen. Dit deed ik met een groepje leerlingen die allemaal een andere opdrachtgever hadden. We gingen gezamenlijk onze project presenteren van wat we tot nu toe gebouwd hadden. Hierin lieten we zien waarom we voor dit idee kozen en hoe het zou moeten werken voor de gebruiker. Ook kregen we te zien wat andere mensen gebouwd hadden om eventueel inspiratie te krijgen. Toen ik mijn project presenteerde kreeg ik vooral tops over hoe kleurrijk en clean het eruit zag. Ook kreeg ik de tip om klein te beginnen om te voorkomen dat ik vast zou lopen omdat ze vond dat mijn idee te vergrijpend zou zijn.
+
+### Lighthouse
+![image](https://github.com/Davidvboxt/proof-of-concept/assets/112856021/f10fa2cd-199a-4e29-b52c-ad2793c4ca03)
+
+Ik heb ook een lighthouse test gedaan op accessbility en deze is best goed terug gekomen alleen had de achtergrond- en voorgrondkleuren een onvoldoende contrastverhouding. Dit zou ik kunnen oplossen door met mijn opdrachtgever te overleggen welke kleur anders dan grijs hij als achtergrond kleur wilt.
+
+
+
