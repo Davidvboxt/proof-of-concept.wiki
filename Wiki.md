@@ -48,6 +48,27 @@ Om te kunnen laten zien wie er allemaal in de huidige maand jarig was moest ik d
     'Authentication-Secret': "eiZOT04oWOcQUg2XEzkiI42XyvNInifc"
   }`
 
+Ook moest ik de data filteren om alleen de verjaardagen te laten zien die alleen die maand afspeelde. Dit was voor mij ook een uitdaging en kon ik ook niet zonder hulp van een docent bouwen. Ik filterde het doormiddel van een `dataArray.filter`. Hierin vertelde ik dat ik alleen de 2de object wou laten zien. Het 2de object in de array was namelijk de maand waarin de persoon jarig was. Door dit aan te geven moest ik het object splitten. Dit deed ik doormiddel van een .split functie.
+
+`
+      let currentMonth = d.getMonth() - 3;
+      let currentDay = d.getDay();
+      console.log(urlPersonen)
+
+      // Laat alleen de verjaardagen van deze maand en de huidige dag zien.
+      const birthdaysThisMonth = dataArray.filter(person => {
+        if (person.date_of_birth) {
+          const month = person.date_of_birth.split('-')[1]
+          const day = person.date_of_birth.split('-')[2]
+          console.log(data);
+
+
+          if (Number(month) == currentMonth) {
+            return person
+          }
+        }
+      })
+`
 
 ## Integreren
 
