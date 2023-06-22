@@ -82,6 +82,8 @@ Tijdens een Code/Design-review verzamelde ik feedback op mijn prototype door een
 ### Lighthouse
 <img width="516" alt="image" src="https://github.com/Davidvboxt/proof-of-concept/assets/112856021/f10fa2cd-199a-4e29-b52c-ad2793c4ca03">
 
+
+
 Ik heb ook een lighthouse test gedaan op accessbility en deze is best goed terug gekomen alleen had de achtergrond- en voorgrondkleuren een onvoldoende contrastverhouding. Dit zou ik kunnen oplossen door met mijn opdrachtgever te overleggen welke kleur anders dan grijs hij als achtergrond kleur wilt.
 
 
